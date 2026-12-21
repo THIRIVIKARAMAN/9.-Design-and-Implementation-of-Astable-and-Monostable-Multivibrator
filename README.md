@@ -94,7 +94,7 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 **GRAPH:**
 
-<img width="1034" height="1422" alt="image" src="https://github.com/user-attachments/assets/f2b5ce53-1c3b-4a6f-a80a-d29c75751fd8" />
+<img width="700" alt="multivibrator graph" src="image.png" />
 
 
 **RESULT:**
