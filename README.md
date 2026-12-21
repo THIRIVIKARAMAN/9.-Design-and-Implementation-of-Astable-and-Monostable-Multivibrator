@@ -77,19 +77,19 @@ RA=7.2KΩ, RB= 3.6KΩ
 
   **CIRCUIT DIAGRAM**
   
-<img width="1600" height="1216" alt="image" src="https://github.com/user-attachments/assets/fbe1ace7-031e-40a6-88b0-900e7df16131" />
-<img width="1600" height="1213" alt="image" src="https://github.com/user-attachments/assets/985e21d9-7566-4439-b76e-2fad768f4454" />
+<img width="700" alt="exp9-monostable-circuit" src="exp9-monostable-circuit.jpg" />
+<img width="700" alt="exp9-astable-circuit" src="exp9-astable-circuit.jpg" />
 
 
   **MODEL GRAPH:**
 
-<img width="1458" height="1080" alt="image" src="https://github.com/user-attachments/assets/24887db1-488d-4532-b731-4dafaf909334" />
-<img width="1321" height="939" alt="image" src="https://github.com/user-attachments/assets/5965e7c9-65a2-4277-b856-d1d0ab7cccf2" />
+<img width="700" alt="exp9-monostable-model-graph" src="exp9-monostable-model-graph.jpg" />
+<img width="700" alt="exp9-astable-model-graph" src="exp9-astable-model-graph.jpg" />
 
 
   **TABULATION:**
  
-<img width="1599" height="1077" alt="image" src="https://github.com/user-attachments/assets/3999094c-e5c9-4c87-b02e-65eef7f52cbb" />
+<img width="700" alt="exp9-tabulation" src="exp9-tabulation.jpg" />
 <img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/7ca4fbb1-5b5e-434b-a2d9-a0d14ceb8f28" />
 
 **GRAPH:**
